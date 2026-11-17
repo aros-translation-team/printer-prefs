@@ -220,7 +220,7 @@ Sort/hvid
 ;
 MSG_TISK_GRAY
 Gråtoner
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Farve
@@ -228,7 +228,7 @@ Farve
 ;
 MSG_TISK_GRAY2
 Gråtoner 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positiv

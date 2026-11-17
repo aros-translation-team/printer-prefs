@@ -221,7 +221,7 @@ Noir & blanc
 ;
 MSG_TISK_GRAY
 Gris
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Couleur
@@ -229,7 +229,7 @@ Couleur
 ;
 MSG_TISK_GRAY2
 Gris 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positive

@@ -220,7 +220,7 @@ Fekete-fehér
 ;
 MSG_TISK_GRAY
 Szürkeárnyalatos
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Szín
@@ -228,7 +228,7 @@ Szín
 ;
 MSG_TISK_GRAY2
 Szürkeárnyalatos 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Pozitív

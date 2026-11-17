@@ -162,13 +162,13 @@ MSG_TISK_BW (//)
 Black & White
 ;
 MSG_TISK_GRAY (//)
-Greyscape
+Greyscale
 ;
 MSG_TISK_COLOR (//)
 Color
 ;
 MSG_TISK_GRAY2 (//)
-Greyscape 2
+Greyscale 2
 ;
 MSG_TISK_POSITIVE (//)
 Positive

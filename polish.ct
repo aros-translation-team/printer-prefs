@@ -221,7 +221,7 @@ Czarno-bia³a
 ;
 MSG_TISK_GRAY
 Stopnie szaro¶ci
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Barwy
@@ -229,7 +229,7 @@ Barwy
 ;
 MSG_TISK_GRAY2
 Stopnie szaro¶ci 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Pozytyw

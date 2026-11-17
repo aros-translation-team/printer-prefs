@@ -220,7 +220,7 @@ Blanc i negre
 ;
 MSG_TISK_GRAY
 Escala de grisos
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Color
@@ -228,7 +228,7 @@ Color
 ;
 MSG_TISK_GRAY2
 Escala de grisos 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positiu
