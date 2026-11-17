@@ -221,7 +221,7 @@ MSG_TISK_BW
 ;
 MSG_TISK_GRAY
 печать полутонами
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 цветная печать
@@ -229,7 +229,7 @@ MSG_TISK_COLOR
 ;
 MSG_TISK_GRAY2
 печать полутонами 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 как есть

@@ -221,7 +221,7 @@ Zuri-beltza
 ;
 MSG_TISK_GRAY
 Gris-eskala
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Kolorea
@@ -229,7 +229,7 @@ Kolorea
 ;
 MSG_TISK_GRAY2
 Gris-eskala 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positibo

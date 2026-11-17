@@ -220,7 +220,7 @@ Svartvitt
 ;
 MSG_TISK_GRAY
 Gråskala
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Color
@@ -228,7 +228,7 @@ Color
 ;
 MSG_TISK_GRAY2
 Gråskala 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positiv

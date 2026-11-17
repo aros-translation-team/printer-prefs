@@ -220,7 +220,7 @@ Zwart-wit
 ;
 MSG_TISK_GRAY
 Grijstinten
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Kleur
@@ -228,7 +228,7 @@ Kleur
 ;
 MSG_TISK_GRAY2
 Grijstinten 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positief

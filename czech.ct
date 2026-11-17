@@ -221,7 +221,7 @@ MSG_TISK_BW
 ;
 MSG_TISK_GRAY
 Stupnì ¹edi
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Barevná
@@ -229,7 +229,7 @@ Barevná
 ;
 MSG_TISK_GRAY2
 Stupnì ¹edi 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Pozitivní

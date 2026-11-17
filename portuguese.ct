@@ -220,7 +220,7 @@ Preto e Branco
 ;
 MSG_TISK_GRAY
 Escala de cinzentos
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Cor
@@ -228,7 +228,7 @@ Cor
 ;
 MSG_TISK_GRAY2
 Escala de cinzentos 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positivo

@@ -220,7 +220,7 @@ Crno-belo
 ;
 MSG_TISK_GRAY
 Sivi tonovi
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Boja
@@ -228,7 +228,7 @@ Boja
 ;
 MSG_TISK_GRAY2
 Sivi tonovi 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Pozitiv

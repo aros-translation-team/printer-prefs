@@ -220,7 +220,7 @@ Schwarz & Weiﬂ
 ;
 MSG_TISK_GRAY
 Graustufen
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Farbe
@@ -228,7 +228,7 @@ Farbe
 ;
 MSG_TISK_GRAY2
 Graustufen 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positiv

@@ -220,7 +220,7 @@ Mustavalkoinen
 ;
 MSG_TISK_GRAY
 Harmaasävy
-; Greyscape
+; Greyscale
 ;
 MSG_TISK_COLOR
 Väri
@@ -228,7 +228,7 @@ Väri
 ;
 MSG_TISK_GRAY2
 Harmaasävy 2
-; Greyscape 2
+; Greyscale 2
 ;
 MSG_TISK_POSITIVE
 Positiivi
